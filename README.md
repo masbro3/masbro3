@@ -126,9 +126,7 @@ const abi = {
   <img src="https://streak-stats.demolab.com/?user=masbro3&background=000000&border=ffffff&stroke=222222&ring=888888&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=888888&dates=888888" alt="masbro3 GitHub Streak Stats">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=masbro3&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=888888&hide_border=false&custom_title=masbro3%27s%20Contribution%20Graph" width="100%" alt="masbro3 GitHub Contribution Graph">
-</p>
+
 
 ---
 
