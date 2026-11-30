@@ -115,6 +115,9 @@ const abi = {
   <a href="https://github.com/masbro3">
     <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile">
   </a>
+  <a href="mailto:gtagabakalrilis@gmail.com">
+    <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Send Email">
+  </a>
 </p>
 
 ---
