@@ -28,10 +28,6 @@
 
 ## 🚀 About Me
 
-<table width="100%">
-  <tr>
-    <td width="60%" valign="top">
-
 ```js
 const abi = {
   role: "Aspiring AI Consultant",
@@ -55,14 +51,9 @@ const abi = {
 };
 ```
 
-  </td>
-  <td width="40%" align="center" valign="middle">
-    <img src="assets/about.gif" width="100%" alt="Monochrome dithered silhouette animation for Abi (@masbro3)">
-  </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/about.gif" width="50%" alt="Monochrome dithered silhouette animation for Abi (@masbro3)"></p>
 
-> *"[[The past can be a great teacher. — aang/avatar]]"*
+> *"The past can be a great teacher. — Aang/Avatar"*
 
 ---
 
@@ -97,10 +88,6 @@ const abi = {
   <img src="https://img.shields.io/badge/Kali%20Linux%20(Exploring)-000000?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux (Exploring)">
 </p>
 
-<p align="center">
-  <sub><b>Setup:</b> Editor: <code>[[EDITOR]]</code> · Terminal: <code>[[TERMINAL]]</code> · Browser: <code>[[BROWSER]]</code></sub>
-</p>
-
 ---
 
 ## 🤝 Connect
@@ -108,9 +95,6 @@ const abi = {
 <p align="center">
   <a href="https://github.com/masbro3">
     <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile">
-  </a>
-  <a href="mailto:[[EMAIL]]">
-    <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Send Email">
   </a>
 </p>
 
