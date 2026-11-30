@@ -28,6 +28,10 @@
 
 ## 🚀 About Me
 
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+
 ```js
 const abi = {
   role: "Aspiring AI Consultant",
@@ -51,7 +55,22 @@ const abi = {
 };
 ```
 
-<p align="center"><img src="assets/about.gif" width="50%" alt="Monochrome dithered silhouette animation for Abi (@masbro3)"></p>
+  </td>
+  <td width="40%" align="center" valign="middle">
+    <picture>
+      <source media="(max-width: 767px)" srcset="assets/blank.png">
+      <img src="assets/about.gif" width="100%" alt="Monochrome dithered silhouette animation for Abi (@masbro3)">
+    </picture>
+  </td>
+  </tr>
+</table>
+
+<p align="center">
+  <picture>
+    <source media="(min-width: 768px)" srcset="assets/blank.png">
+    <img src="assets/about.gif" width="50%" alt="Monochrome dithered silhouette animation for Abi (@masbro3)">
+  </picture>
+</p>
 
 > *"The past can be a great teacher. — Aang/Avatar"*
 
